@@ -31,7 +31,7 @@ HOME | phone number
 
 | Name | Description |
 |---|---|
-ID | Unique ID number assigned by application when vehicle first entered
+ID | Unique ID number assigned by application when material first entered
 BARCODE |  ( is this a number? How is it entered? )
 SUPPLIER | ( is this a freeform text typed by user, or id in a table of suppliers? )
 BOUGHT | Units bought
@@ -39,6 +39,8 @@ STORED |  Where stored (including at employee)
 INVENTORY | Units
 USED | ???
 ORDER | Units to be ordered
+
+Should we not have a column where the material is described ( e.g. 2 by 4 by 8 lumber  )?
 
 # VEHICLES
 
