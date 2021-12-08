@@ -45,3 +45,6 @@ The job entry form will be displayed with the existing information for that job
 - Edit the information 
 - Click the UPDATE button
 
+# Working with the other categories
+
+The other categories ( PARTS, EMPLOYEES, MATERIALS or VEHICLES ) work in the same way as JOBS.  Click on the category required in the TABLES menu to start.
