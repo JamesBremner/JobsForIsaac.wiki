@@ -21,7 +21,7 @@ MATERIAL |  ID of material  ( will there be more than one material per job? )
 | Name | Description |
 |---|---|
 ID | Unique ID number assigned by application when employee first entered
-BARCODE |  ( is this a number? )
+BARCODE |  ( is this a number? How is it entered? )
 FIRST | name
 LAST | name
 CELL | phone number
@@ -29,7 +29,16 @@ HOME | phone number
 
 # MATERIALS
 
-Details of this to be discussed
+| Name | Description |
+|---|---|
+ID | Unique ID number assigned by application when vehicle first entered
+BARCODE |  ( is this a number? How is it entered? )
+SUPPLIER | ( is this a freeform text typed by user, or id in a table of suppliers? )
+BOUGHT | Units bought
+STORED |  Where stored (including at employee) 
+INVENTORY | Units
+USED | ???
+ORDER | Units to be ordered
 
 # VEHICLES
 
