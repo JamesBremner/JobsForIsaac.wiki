@@ -1,0 +1,48 @@
+# JOBS
+
+| Name | Description |
+|---|---|
+ID | Unique ID number assigned by application when Job first entered
+TIME | Date/Time when job created
+START | Date/Time job will start ( entered by user? )
+ASSIGN | ID of employee assigned to job
+
+# PARTS
+| Name | Description |
+|---|---|
+ID | Unique ID number assigned by application when part first entered
+JOB | ID of job that this is part of
+START | Planned start date of this job part ( entered by user? )
+END | Date job part ended ( entered by user? )
+MATERIAL |  ID of material  ( will there be more than one material per job? )
+
+# EMPLOYEES
+
+| Name | Description |
+|---|---|
+ID | Unique ID number assigned by application when employee first entered
+BARCODE |  ( is this a number? )
+FIRST | name
+LAST | name
+CELL | phone number
+HOME | phone number
+
+# MATERIALS
+
+Details of this to be discussed
+
+# VEHICLES
+
+Details of this to be discussed.  How does this fit in with the rest?
+
+# HISTORY
+
+| Name | Description |
+|---|---|
+TABLE | JOBS or PARTS or EMPLOYEES or ...
+COLUMN | Column number in table
+DATE | Date / Time the table column was entered or  modified
+CONTENT | The column contents that were entered
+
+
+
