@@ -7,6 +7,8 @@ TIME | Date/Time when job created
 START | Date/Time job will start ( entered by user? )
 ASSIGN | ID of employee assigned to job
 
+Surely we need a way to enter a brief description of the job ( e.g. "new roof for Mrs Brown" )?
+
 # PARTS
 | Name | Description |
 |---|---|
