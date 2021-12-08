@@ -33,7 +33,14 @@ Details of this to be discussed
 
 # VEHICLES
 
-Details of this to be discussed.  How does this fit in with the rest?
+| Name | Description |
+|---|---|
+ID | Unique ID number assigned by application when vehicle first entered
+PLATE |
+MAKE |
+MODEL |
+COLOR |
+DRIVER | Employee ID driving the vehicle
 
 # HISTORY
 
