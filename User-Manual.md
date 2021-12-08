@@ -13,3 +13,35 @@ There are no existing jobs, so the application takes you directly to the job ent
 - Click the CREATE button
 
 The new job has now been added to the JOBS table, which you can see either by clicking the READ button in the JOB entry form or the JOBS item in the TABLES menu
+
+# Enter another job
+
+- Select JOBS item from the TABLES menu
+
+A list of all existing jobs will be displayed.  
+
+![image](https://user-images.githubusercontent.com/2046227/145252856-d62c2a50-8b6f-4643-95a0-0d6b1fac9dda.png)
+
+- Click on the dismiss button on the top right
+
+The application will display an empty job form
+
+- Enter new job details
+- Click CREATE button
+
+
+# Update a job
+
+- Select JOBS item from the TABLES menu
+
+A list of all existing jobs will be displayed. 
+
+![image](https://user-images.githubusercontent.com/2046227/145253519-e79e261a-1773-4779-a059-c4fe3355f8b8.png)
+
+- Click on the ID number of the job to be updated
+
+The job entry form will be displayed with the existing information for that job
+
+- Edit the information 
+- Click the UPDATE button
+
