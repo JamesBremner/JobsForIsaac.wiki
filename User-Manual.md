@@ -48,3 +48,12 @@ The job entry form will be displayed with the existing information for that job
 # Working with the other categories
 
 The other categories ( PARTS, EMPLOYEES, MATERIALS or VEHICLES ) work in the same way as JOBS.  Click on the category required in the TABLES menu to start.
+
+# Attaching a PART to a JOB
+
+- Select the PART table
+- Select the PART to be attached
+
+The list of all existing jobs will be displayed.
+
+- Select job to attach part to by clicking on the JOB ID label
