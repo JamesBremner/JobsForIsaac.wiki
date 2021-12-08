@@ -14,7 +14,7 @@ ID | Unique ID number assigned by application when part first entered
 JOB | ID of job that this is part of
 START | Planned start date of this job part ( entered by user? )
 END | Date job part ended ( entered by user? )
-MATERIAL |  ID of material  ( will there be more than one material per job? )
+MATERIAL |  ID of material  ( will there be more than one material per job part? )
 
 # EMPLOYEES
 
